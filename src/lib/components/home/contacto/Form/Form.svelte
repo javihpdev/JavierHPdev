@@ -143,7 +143,7 @@
 								placeholder="tu@email.com"
 								bind:value={email}
 								required
-								class="w-full rounded-xl border bg-slate-700/50 px-4 py-3 text-white placeholder-slate-400 transition-colors focus:border-blue-500 focus:ring-0 focus:outline-none"
+								class="w-full rounded-xl border border-slate-600 bg-slate-700/50 px-4 py-3 text-white placeholder-slate-400 transition-colors focus:border-blue-500 focus:ring-0 focus:outline-none"
 							/>
 						</div>
 

@@ -41,34 +41,29 @@
 
         <!-- Projects Grid -->
         <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3 mb-16">
-            <!-- Project 1: Airsoft Atlántico -->
-            <!-- Project 5: Vistalist -->
+           <AirsoftAtlantico
+                showGif={showGif}
+              />
             <Vistalist
                 showGifVistalist={showGifVistalist}
             />
             <VexcaTax
                 showGifVexcaTax={showGifVexcaTax}
                 />
-           <AirsoftAtlantico
-                showGif={showGif}
-              />
             <HangarCafe showGifHangarCafe={showGifHangarCafe} />
 
             <JardinTacoronte showGifJardinTacoronte={showGifJardinTacoronte} />
 
             <LaCordillera showGifLaCordillera={showGifLaCordillera} />
 
-            <!-- Project 4: ListenStudy -->
             <ListenStudyCard
                 showGifListenStudy={showGifListenStudy}
             />
 
-            <!-- Project 2: Historiatelo -->
             <Historiatelo
                 showGifHistoriatelo={showGifHistoriatelo}
             />
 
-            <!-- Project 4: GePro -->
             <GePro
                 showGifGepro={showGifGepro}
             />
